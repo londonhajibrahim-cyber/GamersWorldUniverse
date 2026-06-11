@@ -1,0 +1,7 @@
+- Goal today: Build the synthwave web arcade homepage and Minecraft Tetris card
+- Current milestone: Milestone 1
+- Working now: HTML/CSS structure
+- Broken now: None
+- Next action (one step only): Wait for user input on Game 2
+- Last QA pass: 
+- Last security pass: 

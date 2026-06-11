@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Minecraft Tetris - Gamer's World</title>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Outfit:wght@300;500;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="tetris.css">
+</head>
+<body>
+
+    <!-- Background Layer -->
+    <div class="synthwave-bg tetris-bg"></div>
+
+    <div class="game-container">
+        <header class="game-header">
+            <h1 class="neon-title small-title">MINECRAFT TETRIS</h1>
+            <button class="back-btn" onclick="window.location.href='index.html'">EXIT TO LOBBY</button>
+        </header>
+
+        <main class="arcade-machine">
+            <div class="screen-bezel">
+                <div class="game-screen">
+                    <canvas id="tetris-canvas" width="300" height="600"></canvas>
+                    
+                    <div id="game-overlay" class="overlay">
+                        <h2 id="overlay-title">READY?</h2>
+                        <p id="overlay-subtitle">Press SPACE to start</p>
+                        <p class="controls">Arrow Keys = Move/Rotate<br>Down = Soft Drop<br>C = Change Shape</p>
+                    </div>
+                </div>
+            </div>
+
+            <aside class="game-stats">
+                <div class="stat-box">
+                    <h3>SCORE</h3>
+                    <div id="score">0</div>
+                </div>
+                <div class="stat-box">
+                    <h3>LEVEL</h3>
+                    <div id="level">1</div>
+                </div>
+                <div class="stat-box">
+                    <h3>LINES</h3>
+                    <div id="lines">0</div>
+                </div>
+                <div class="stat-box next-piece-box">
+                    <h3>NEXT</h3>
+                    <canvas id="next-canvas" width="120" height="120"></canvas>
+                </div>
+            </aside>
+        </main>
+    </div>
+
+    <script src="tetris.js"></script>
+</body>
+</html>

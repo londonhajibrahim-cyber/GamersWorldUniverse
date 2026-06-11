@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gamer's World Universe</title>
+    <meta name="description" content="A synthwave neon arcade universe featuring Minecraft Tetris and more!">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Outfit:wght@300;500;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Background Layer -->
+    <div class="synthwave-bg"></div>
+
+    <div class="content-wrapper">
+        <header>
+            <h1 class="neon-title">GAMER'S WORLD UNIVERSE</h1>
+            <p class="subtitle">Enter the Neon Arcade</p>
+        </header>
+
+        <main class="arcade-grid">
+            <!-- Game 1: Minecraft Tetris -->
+            <article class="game-card">
+                <div class="card-image-wrapper">
+                    <img src="assets/game1.png" alt="Minecraft Tetris Game Cover" class="game-img">
+                    <div class="glow-overlay"></div>
+                </div>
+                <div class="card-content">
+                    <h2 class="game-title">Minecraft Tetris</h2>
+                    <p class="game-desc">Cubes meet blocks in this synthwave block-stacking adventure.</p>
+                    <button class="play-btn" onclick="window.location.href='tetris.html'">START GAME</button>
+                </div>
+            </article>
+
+            <!-- Game 2 Placeholder -->
+            <article class="game-card placeholder-card">
+                <div class="card-image-wrapper">
+                    <div class="placeholder-img">
+                        <span class="question-mark">?</span>
+                    </div>
+                    <div class="glow-overlay"></div>
+                </div>
+                <div class="card-content">
+                    <h2 class="game-title">Coming Soon...</h2>
+                    <p class="game-desc">Awaiting player 2 selection.</p>
+                    <button class="play-btn disabled" disabled>LOCKED</button>
+                </div>
+            </article>
+        </main>
+    </div>
+
+</body>
+</html>

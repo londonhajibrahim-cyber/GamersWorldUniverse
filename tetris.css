@@ -1,0 +1,179 @@
+/* Game specific styles */
+.tetris-bg {
+    filter: brightness(0.4) contrast(1.3) blur(2px);
+}
+
+.game-container {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 1rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.game-header {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 2rem;
+}
+
+.small-title {
+    font-size: 2.5rem;
+    margin: 0;
+}
+
+.back-btn {
+    background: transparent;
+    color: var(--electric-blue);
+    border: 2px solid var(--electric-blue);
+    padding: 0.5rem 1rem;
+    font-family: 'Orbitron', sans-serif;
+    cursor: pointer;
+    border-radius: 4px;
+    transition: all 0.3s;
+}
+
+.back-btn:hover {
+    background: var(--electric-blue);
+    color: var(--black-base);
+    box-shadow: 0 0 15px var(--electric-blue);
+}
+
+.arcade-machine {
+    display: flex;
+    gap: 2rem;
+    background: rgba(10, 10, 10, 0.85);
+    padding: 2rem;
+    border-radius: 16px;
+    border: 3px solid var(--neon-purple);
+    box-shadow: 0 0 30px rgba(188, 19, 254, 0.5), inset 0 0 20px rgba(188, 19, 254, 0.2);
+    backdrop-filter: blur(15px);
+}
+
+.screen-bezel {
+    background: #000;
+    padding: 1rem;
+    border-radius: 8px;
+    border: 2px solid #333;
+    box-shadow: inset 0 0 10px #000;
+}
+
+.game-screen {
+    position: relative;
+    width: 300px;
+    height: 600px;
+    background: #050505;
+    border: 1px solid var(--electric-blue);
+    box-shadow: 0 0 20px rgba(0, 243, 255, 0.2);
+}
+
+canvas {
+    display: block;
+}
+
+/* Overlay */
+.overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.8);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    z-index: 10;
+    transition: opacity 0.3s;
+}
+
+.overlay.hidden {
+    opacity: 0;
+    pointer-events: none;
+}
+
+#overlay-title {
+    font-family: 'Orbitron', sans-serif;
+    color: var(--electric-blue);
+    font-size: 2.5rem;
+    text-shadow: 0 0 15px var(--electric-blue);
+    margin-bottom: 1rem;
+    animation: pulsate 1s infinite alternate;
+}
+
+#overlay-subtitle {
+    color: #fff;
+    margin-bottom: 2rem;
+    letter-spacing: 2px;
+}
+
+.controls {
+    color: var(--neon-purple);
+    font-size: 0.9rem;
+    line-height: 1.8;
+}
+
+/* Stats */
+.game-stats {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+    width: 150px;
+}
+
+.stat-box {
+    background: rgba(0, 0, 0, 0.5);
+    border: 1px solid var(--electric-blue);
+    padding: 1rem;
+    text-align: center;
+    border-radius: 8px;
+    box-shadow: inset 0 0 10px rgba(0, 243, 255, 0.1);
+}
+
+.stat-box h3 {
+    font-family: 'Orbitron', sans-serif;
+    color: var(--neon-purple);
+    font-size: 1rem;
+    margin-bottom: 0.5rem;
+    letter-spacing: 1px;
+}
+
+.stat-box div {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 1.5rem;
+    color: #fff;
+    text-shadow: 0 0 5px #fff;
+}
+
+.next-piece-box {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    height: 180px;
+}
+
+#next-canvas {
+    background: transparent;
+    margin-top: 0.5rem;
+}
+
+@media (max-width: 768px) {
+    .arcade-machine {
+        flex-direction: column;
+        align-items: center;
+    }
+    .game-stats {
+        flex-direction: row;
+        width: 100%;
+        justify-content: space-around;
+        flex-wrap: wrap;
+    }
+    .next-piece-box {
+        height: auto;
+    }
+}
